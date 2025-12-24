@@ -1,0 +1,50 @@
+{
+  "updatedAt": "2025-12-24T00:00:00Z",
+  "items": [
+    {
+      "id": "p_paper_a4",
+      "title": "Бумага А4 500 листов",
+      "url": "https://www.ozon.ru/product/bumaga-a4-500",
+      "category": "Бумага",
+      "active": true,
+      "addedAt": "2025-12-24T12:34:56Z",
+      "note": "Для принтера в 214б"
+    },
+    {
+      "id": "p_tubes_15",
+      "title": "Пробирки 15 мл (упаковка 100 шт.)",
+      "url": "https://www.ozon.ru/product/probirki-15ml-100",
+      "category": "Расходники",
+      "active": true,
+      "addedAt": "2025-12-24T12:40:00Z",
+      "note": "Нужны для серии тестов"
+    },
+    {
+      "id": "p_gloves_m",
+      "title": "Перчатки нитриловые M (100 шт.)",
+      "url": "https://www.ozon.ru/product/perchatki-nitril-m",
+      "category": "Защита",
+      "active": true,
+      "addedAt": "2025-12-24T12:45:00Z",
+      "note": "Без пудры"
+    },
+    {
+      "id": "p_marker_lab",
+      "title": "Маркер лабораторный стойкий",
+      "url": "https://www.ozon.ru/product/marker-lab",
+      "category": "Инструменты",
+      "active": false,
+      "addedAt": "2025-12-24T12:50:00Z",
+      "note": "Временно не требуется"
+    },
+    {
+      "id": "p_ethanol_1l",
+      "title": "Этанол 96% 1 л",
+      "url": "https://www.ozon.ru/product/etanol-96-1l",
+      "category": "Реактивы",
+      "active": true,
+      "addedAt": "2025-12-24T12:55:00Z",
+      "note": "Для очистки оборудования"
+    }
+  ]
+}

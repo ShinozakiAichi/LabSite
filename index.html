@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Лаборантская — список пожертвований</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="container">
+        <div class="header-top">
+          <div>
+            <p class="header-kicker">Лаборантская</p>
+            <h1>Список товаров-пожертвований</h1>
+            <p class="header-description">
+              Поддержите лабораторию: актуальные позиции можно открыть на OZON.
+              Если товар больше не нужен, ссылка скрывается.
+            </p>
+          </div>
+          <div class="header-meta">
+            <div class="meta-item">
+              <span class="meta-label">Обновлено</span>
+              <span id="updatedAt" class="meta-value">—</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Показано</span>
+              <span id="resultCount" class="meta-value">0 / 0</span>
+            </div>
+          </div>
+        </div>
+        <section class="controls" aria-label="Фильтры">
+          <label class="control">
+            <span>Поиск</span>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Название, категория, примечание, ссылка"
+            />
+          </label>
+          <label class="control">
+            <span>Категория</span>
+            <select id="categorySelect">
+              <option value="all">Все категории</option>
+            </select>
+          </label>
+          <label class="control control-toggle">
+            <span>Показывать неактуальные</span>
+            <input id="showInactive" type="checkbox" />
+          </label>
+        </section>
+      </div>
+    </header>
+
+    <main class="container">
+      <div id="errorMessage" class="error-message" hidden></div>
+      <section id="itemsGrid" class="items-grid" aria-live="polite"></section>
+    </main>
+
+    <template id="itemCardTemplate">
+      <article class="item-card">
+        <div class="item-card__header">
+          <span class="item-badge"></span>
+          <span class="item-status" hidden>Неактуально</span>
+        </div>
+        <h2 class="item-title"></h2>
+        <p class="item-note" hidden></p>
+        <div class="item-actions">
+          <a class="item-link" target="_blank" rel="noopener noreferrer">
+            Открыть на OZON
+          </a>
+        </div>
+        <div class="item-id"></div>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
